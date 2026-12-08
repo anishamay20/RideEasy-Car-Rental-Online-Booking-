@@ -1,0 +1,7 @@
+RewriteEngine On
+# Force HTTPS (enable on live server, disable on localhost)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Basic hardening
+Options -Indexes
